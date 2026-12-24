@@ -1,9 +1,14 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
   title: "ClipAI - Turn Videos into Viral Clips",
   description: "Discover and export the best moments from your videos with AI.",
+  applicationName: "ClipAI",
+};
+
+export const viewport: Viewport = {
+  themeColor: "#604fd2",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
