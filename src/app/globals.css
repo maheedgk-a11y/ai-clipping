@@ -220,6 +220,80 @@ button {
   letter-spacing: -0.25px;
 }
 
+.transcript-label {
+  display: block;
+  margin: 22px 0 8px;
+  color: #656873;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.transcript-input {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 158px;
+  resize: vertical;
+  border: 1px solid #e4e5ea;
+  border-radius: 9px;
+  padding: 13px 14px;
+  outline: 0;
+  color: #34363d;
+  background: #fcfcfd;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.transcript-input:focus {
+  border-color: #7565dc;
+  box-shadow: 0 0 0 3px rgba(117, 101, 220, 0.08);
+}
+
+.transcript-input::placeholder {
+  color: #adafb7;
+}
+
+.analyze-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 15px;
+}
+
+.analyze-row p {
+  margin: 0;
+  color: #8d8f98;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.analysis-error {
+  margin: 12px 0 0;
+  color: #b42332;
+  font-size: 12px;
+}
+
+.result-count {
+  color: #777982;
+  font-size: 11px;
+}
+
+.empty-suggestions {
+  margin-top: 16px;
+  border: 1px dashed #dfe0e7;
+  border-radius: 11px;
+  padding: 24px;
+  color: #83858f;
+  background: rgba(255, 255, 255, 0.65);
+  font-size: 12px;
+  line-height: 1.6;
+  text-align: center;
+}
+
+.empty-suggestions strong {
+  color: #5d4bd8;
+}
+
 .ai-badge {
   display: flex;
   align-items: center;
@@ -431,13 +505,19 @@ button {
   left: 18px;
   bottom: 32px;
   width: 75%;
+  max-height: 105px;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 5;
   color: #fff;
-  font-size: 18px;
+  font-size: 15px;
   font-weight: 900;
   line-height: 1.05;
   letter-spacing: -0.7px;
   text-shadow: 0 2px 12px rgba(0, 0, 0, 0.22);
   white-space: pre-line;
+  overflow-wrap: anywhere;
 }
 
 .play-button {
@@ -600,6 +680,15 @@ button {
 
   .source-row {
     grid-template-columns: 1fr;
+  }
+
+  .analyze-row {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .analyze-row .generate-button {
+    width: auto;
   }
 
   .or {
